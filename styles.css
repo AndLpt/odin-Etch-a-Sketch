@@ -2,25 +2,31 @@
     box-sizing: border-box;
 }
 
+body {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+}
+
 #container {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    width: 70vw;
-    height: 70vw;
+    width: 960px;
+    height: 960px;
 }
-
 
 .verticalDiv {
     display: flex;
-    justify-content: space-between;
     background-color: red;
-    flex: 1 0 calc(100% / 16); 
+    flex: 1 0 calc(100% / numberOfSquaresPerSide); 
     aspect-ratio: 1; 
 }
 
 .horizontalDiv {
     border: 1px solid lightgray; 
-    flex: 1 0 calc(100% / 16); 
+    flex: 1 0 calc(100% / numberOfSquaresPerSide); 
     aspect-ratio: 1;
 }
+
+
