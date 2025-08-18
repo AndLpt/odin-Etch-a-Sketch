@@ -16,17 +16,18 @@ body {
     height: 960px;
 }
 
-.verticalDiv {
+.verticalDiv, 
+.horizontalDiv {
     display: flex;
-    background-color: red;
-    flex: 1 0 calc(100% / numberOfSquaresPerSide); 
+    flex: 1 0 calc(100% / var(--numberOfSquaresPerSide));
     aspect-ratio: 1; 
 }
 
 .horizontalDiv {
     border: 1px solid lightgray; 
-    flex: 1 0 calc(100% / numberOfSquaresPerSide); 
-    aspect-ratio: 1;
+    background-color: red;
 }
+
+
 
 
